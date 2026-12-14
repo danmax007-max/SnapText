@@ -1,0 +1,24 @@
+# Swift Package Manager & Xcode build artifacts
+.build/
+.swiftpm/
+*.xcodeproj
+*.xcworkspace
+DerivedData/
+
+# Built app bundles & distribution archives
+SnapText.app/
+*.dmg
+*.zip
+
+# Local signing & certificate materials
+*.p12
+*.pem
+*.cer
+*.key
+
+# Environment & secrets
+.env
+.env.*
+
+# macOS Finder metadata
+.DS_Store
